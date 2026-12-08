@@ -1,0 +1,22 @@
+{
+  "sence1.jpg": {
+    "instruction": "Navigate to the white cabinet and stop in front of it.",
+    "target": "white cabinet"
+  },
+  "scene2222.jpg": {
+    "instruction": "Navigate to the lamp and stop in front of it.",
+    "target": "lamp"
+  },
+  "scene3333.jpg": {
+    "instruction": "Navigate to the toilet lid and stop in front of it.",
+    "target": "toilet lid"
+  },
+  "scene4.jpg": {
+    "instruction": "Navigate to the laptop and stop in front of it.",
+    "target": "laptop"
+  },
+  "scene5.jpg": {
+    "instruction": "Navigate to the microwave and stop in front of it.",
+    "target": "microwave"
+  }
+}

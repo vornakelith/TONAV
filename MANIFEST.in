@@ -1,0 +1,22 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md
+include internnav_instructions.txt
+include third_party/sources.json
+include third_party/sam2/README.md third_party/sam2/INSTALL.md third_party/sam2/pyproject.toml
+recursive-include docs *.md
+recursive-include licenses *
+recursive-include requirements *.txt
+recursive-include assets/realworld_sample_data1 *.jpg *.txt *.json
+recursive-include deploy/instruction-generation *.sh *.txt
+recursive-include tests *.py
+recursive-include internnav *.py *.yaml *.yml *.json *.txt *.gz *.xml *.urdf *.obj *.stl *.png LICENSE
+recursive-include scripts *.py *.sh *.yaml *.yml *.json
+recursive-include the_last_nav *.py *.sh *.md
+recursive-include deploy/internnav-real *
+recursive-include third_party/diffusion-policy *.py *.yaml *.yml *.json *.txt *.xml *.urdf *.obj *.stl *.png *.md LICENSE
+recursive-include third_party/sam2 *.py *.yaml *.yml *.cu *.c *.cpp *.h *.hpp MANIFEST.in LICENSE LICENSE_cctorch
+global-exclude *.py[cod]
+prune checkpoints
+prune output
+prune output2
+prune captures
+prune test_data

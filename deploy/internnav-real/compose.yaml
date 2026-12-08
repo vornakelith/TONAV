@@ -1,0 +1,26 @@
+services:
+  internnav:
+    image: internnav-real:local
+    build:
+      context: ../..
+      dockerfile: deploy/internnav-real/Dockerfile
+      additional_contexts:
+        unitree: ${UNITREE_SOURCE:-../../../unitree_ros2/cyclonedds_ws/src/unitree}
+    init: true
+    network_mode: host
+    shm_size: 8gb
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+    environment:
+      UNITREE_INTERFACE: ${UNITREE_INTERFACE:-eno1}
+      ROS_LOG_DIR: /workspace/InternNav/output2/ros_logs
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ['0']
+              capabilities: [gpu]
+    volumes:
+      - ../..:/workspace/InternNav:ro
+      - ../../output2:/workspace/InternNav/output2
+    command: [check]

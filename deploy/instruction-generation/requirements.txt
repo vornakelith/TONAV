@@ -1,0 +1,4 @@
+dashscope==1.27.8
+openai==3.63.0
+pillow==13.0.0
+requests==2.32.5
